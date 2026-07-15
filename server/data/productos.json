@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "nombre": "Cabecera Clásica",
+    "descripcion": "Diseño atemporal con líneas rectas y acabados refinados. Fabricada en madera maciza con tapizado suave, ideal para cualquier dormitorio que busque un toque de elegancia tradicional.",
+    "colores": [
+      { "nombre": "Blanco", "hex": "#FFFFFF" },
+      { "nombre": "Negro", "hex": "#222222" },
+      { "nombre": "Marrón", "hex": "#8B4513" },
+      { "nombre": "Azul Marino", "hex": "#1B2A4A" },
+      { "nombre": "Gris", "hex": "#6B6B6B" }
+    ],
+    "precios": { "pequeña": 200, "mediana": 350, "grande": 500 },
+    "imagen": "/img/cabecera_blanca.svg"
+  },
+  {
+    "id": 2,
+    "nombre": "Cabecera Imperial",
+    "descripcion": "Inspirada en los estilos europeos, con capitoné en diamante y botones decorativos. Aporta un aire majestuoso y sofisticado a la habitación principal.",
+    "colores": [
+      { "nombre": "Blanco", "hex": "#FFFFFF" },
+      { "nombre": "Vino", "hex": "#722F37" },
+      { "nombre": "Azul Marino", "hex": "#1B2A4A" },
+      { "nombre": "Verde Oliva", "hex": "#556B2F" },
+      { "nombre": "Negro", "hex": "#222222" }
+    ],
+    "precios": { "pequeña": 280, "mediana": 420, "grande": 600 },
+    "imagen": "/img/cabecera_blanca.svg"
+  },
+  {
+    "id": 3,
+    "nombre": "Cabecera Lounge",
+    "descripcion": "Diseño moderno y acogedor con cabezal acolchado lateral. Perfecta para espacios donde se busca confort sin sacrificar estilo.",
+    "colores": [
+      { "nombre": "Blanco", "hex": "#FFFFFF" },
+      { "nombre": "Gris Claro", "hex": "#D3D3D3" },
+      { "nombre": "Gris", "hex": "#6B6B6B" },
+      { "nombre": "Verde Oliva", "hex": "#556B2F" },
+      { "nombre": "Beige", "hex": "#F5F5DC" }
+    ],
+    "precios": { "pequeña": 180, "mediana": 280, "grande": 400 },
+    "imagen": "/img/cabecera_blanca.svg"
+  },
+  {
+    "id": 4,
+    "nombre": "Cabecera Nórdica",
+    "descripcion": "Líneas limpias y minimalistas propias del estilo escandinavo. Su estructura liviana y tonos suaves la hacen versátil para cualquier decoración.",
+    "colores": [
+      { "nombre": "Blanco", "hex": "#FFFFFF" },
+      { "nombre": "Gris Claro", "hex": "#D3D3D3" },
+      { "nombre": "Azul Petróleo", "hex": "#1B4D6B" },
+      { "nombre": "Rosa", "hex": "#FFB6C1" },
+      { "nombre": "Marrón", "hex": "#8B4513" }
+    ],
+    "precios": { "pequeña": 210, "mediana": 310, "grande": 450 },
+    "imagen": "/img/cabecera_blanca.svg"
+  },
+  {
+    "id": 5,
+    "nombre": "Cabecera Infantil",
+    "descripcion": "Diseño divertido y seguro con bordes redondeados. Ideal para habitaciones infantiles, disponible en colores vibrantes que estimulan la imaginación.",
+    "colores": [
+      { "nombre": "Blanco", "hex": "#FFFFFF" },
+      { "nombre": "Rosa", "hex": "#FFB6C1" },
+      { "nombre": "Celeste", "hex": "#87CEEB" },
+      { "nombre": "Amarillo", "hex": "#FFD700" },
+      { "nombre": "Verde Menta", "hex": "#98FF98" }
+    ],
+    "precios": { "pequeña": 150, "mediana": 220, "grande": 320 },
+    "imagen": "/img/cabecera_blanca.svg"
+  },
+  {
+    "id": 6,
+    "nombre": "Cabecera Juvenil",
+    "descripcion": "Estilo fresco y contemporáneo pensado para adolescentes. Combina madera clara con detalles geométricos en relieve.",
+    "colores": [
+      { "nombre": "Blanco", "hex": "#FFFFFF" },
+      { "nombre": "Naranja", "hex": "#FF8C00" },
+      { "nombre": "Amarillo", "hex": "#FFD700" },
+      { "nombre": "Azul Eléctrico", "hex": "#005A9E" },
+      { "nombre": "Negro", "hex": "#222222" }
+    ],
+    "precios": { "pequeña": 170, "mediana": 250, "grande": 370 },
+    "imagen": "/img/cabecera_blanca.svg"
+  }
+]
